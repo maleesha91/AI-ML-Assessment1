@@ -4,7 +4,7 @@ This ZIP contains the four Jupyter Notebooks, their shared Python helper module,
 Python package requirements, and original saved metrics, tables, and figure outputs.
 
 ## Requirements
-- Python 3.12 (used in the original experiment environment)
+- Python  3.12 (used in the original experiment environment)
 - Internet connection to download CIFAR-10 automatically the first time it runs
 - Install dependencies from requirements.txt. For a standard Python environment:
     python -m pip install -r requirements.txt
