@@ -33,7 +33,7 @@ contain charts/results. Model training may require substantial runtime, especial
 on a CPU. Do not treat stored metrics as newly reproduced results until notebooks
 have been executed in a compatible environment.
 
-Original reported settings are stored in `common.py` (seed 42, 40 epochs,
+Original reported settings are stored in `common.py` (seed 42, 40 epochs, 
 batch size 128 and learning rate 0.001). Notebook 2 uses Exercise 1 results;
 Notebook 3 uses Exercise 2 results; Notebook 4 uses Exercise 2 results. Run
 notebooks in the listed order when rebuilding the results from scratch.
