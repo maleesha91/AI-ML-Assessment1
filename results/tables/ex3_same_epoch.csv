@@ -1,0 +1,5 @@
+,Train acc (%),Val acc (%),Test acc (%),Train-test gap (pp)
+Baseline CNN,96.12,68.78,68.15,27.97
+Dropout (p=0.5),88.26,76.96,76.32,11.94
+Augmentation,79.42,77.14,76.73,2.69
+Dropout + augmentation,75.74,75.2,73.91,1.83

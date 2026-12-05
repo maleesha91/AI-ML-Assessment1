@@ -1,0 +1,5 @@
+Model,Parameters,MMACs / image,Best epoch,Final train loss,Train acc (%),Val acc (%),Test acc (%),Train-test gap (pp),Time / epoch (s)
+Baseline CNN,60362,5.64,7,0.11,81.09,72.2,71.97,9.12,5.48
+Dropout (p=0.5),60362,5.64,38,0.57,87.86,77.12,76.62,11.24,7.69
+Augmentation,60362,5.64,40,0.72,79.42,77.14,76.73,2.69,5.63
+Dropout + augmentation,60362,5.64,33,0.88,76.6,75.98,74.71,1.89,7.79

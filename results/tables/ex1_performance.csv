@@ -1,0 +1,4 @@
+,Loss,Accuracy (%)
+training,0.553,80.52
+validation,1.772,52.4
+test,1.72,52.97

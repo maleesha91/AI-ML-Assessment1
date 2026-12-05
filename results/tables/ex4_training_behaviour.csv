@@ -1,0 +1,7 @@
+,Epochs to 70 % val acc,Selected epoch,Lowest val loss,Lowest-loss epoch,"Train loss, selected model","Train loss, epoch 40",Time / epoch (s)
+W1: 16-32,never,23,0.908,14,0.553,0.507,2.093
+W2: 32-64 (baseline),5,7,0.828,7,0.559,0.114,5.483
+W3: 64-128,4,8,0.809,7,0.45,0.088,20.15
+D1: 3 conv layers,4,7,0.741,6,0.432,0.065,7.184
+D2: 4 conv layers,3,8,0.71,5,0.171,0.049,8.749
+D3: 5 conv layers,3,10,0.711,5,0.072,0.039,11.117

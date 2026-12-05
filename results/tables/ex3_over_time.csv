@@ -1,0 +1,5 @@
+,Best val acc (%),Best acc epoch,"Val acc, epoch 40 (%)",Accuracy drop (pp),Lowest val loss,Lowest loss epoch,"Val loss, epoch 40",Loss rise
+Baseline CNN,72.2,7,68.78,3.42,0.828,7,1.983,1.155
+Dropout (p=0.5),77.12,38,76.96,0.16,0.666,40,0.666,0.0
+Augmentation,77.14,40,77.14,0.0,0.694,37,0.705,0.011
+Dropout + augmentation,75.98,33,75.2,0.78,0.713,33,0.746,0.033

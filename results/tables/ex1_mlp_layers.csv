@@ -1,0 +1,7 @@
+,Layer,Output shape,Parameters
+0,"Flatten(start_dim=1, end_dim=-1)","(3072,)",0
+1,"Linear(in_features=3072, out_features=512, bias=True)","(512,)",1573376
+2,ReLU(),"(512,)",0
+3,"Linear(in_features=512, out_features=256, bias=True)","(256,)",131328
+4,ReLU(),"(256,)",0
+5,"Linear(in_features=256, out_features=10, bias=True)","(10,)",2570

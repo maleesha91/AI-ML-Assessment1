@@ -1,0 +1,9 @@
+Model,Best epoch,Train acc (%),Val acc (%),Test acc (%),Train-test gap (pp),Gap after 40 epochs (pp),Time / epoch (s)
+Baseline CNN,7,81.09,72.2,71.97,9.12,27.97,5.48
+Dropout (p=0.25),28,90.09,75.56,73.98,16.11,18.2,6.94
+Dropout (p=0.5),38,87.86,77.12,76.62,11.24,11.94,7.69
+Dropout (p=0.75),37,81.61,76.62,75.78,5.83,6.2,6.8
+Flip only,25,86.82,74.6,73.83,12.99,15.87,5.84
+Rotation only,26,86.06,73.96,73.07,12.99,14.63,5.8
+Translation only,39,81.63,77.44,76.44,5.19,5.19,5.74
+Augmentation,40,79.42,77.14,76.73,2.69,2.69,5.63
